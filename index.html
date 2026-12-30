@@ -1,130 +1,59 @@
 <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wobble | Nearly round</title>
+<meta name="description" content="A pottery shop page where a lump of clay becomes a vase, falls over and tries again as you scroll.">
+<link rel="icon" href="img/ring.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Wobble</a>
+  <nav aria-label="Main"><a href="#make">Wheel</a><a href="#menu">Pots</a><a href="#about">Class</a><a href="#find">Cracks</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="rm"><img src="img/ring.webp" alt="A white ring shaped vase with dry grass in it" width="640" height="958"></div>
+  <h1><span><i>Nearly</i></span> <span><i>round</i></span></h1>
+  <div class="say"><p>Seven pots made by hand. Some lean a little. So do we.</p><a class="btn" href="#menu">See the pots</a></div>
+</div></section>
 
-        <!--=============== REMIXICONS ===============-->
-        <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
-        
-        <!--=============== SWIPER CSS ===============-->
-        <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><path d="M250 520H350L372 600H228Z" fill="#8a5a3c"/><ellipse cx="300" cy="516" rx="216" ry="42" fill="#5d3a28"/><ellipse cx="300" cy="504" rx="216" ry="42" fill="#a06c48"/><g id="ring" fill="none" stroke="#c08a62" stroke-width="5"><ellipse cx="300" cy="504" rx="176" ry="32" stroke-dasharray="90 60"/><ellipse cx="300" cy="504" rx="136" ry="23" stroke-dasharray="60 44"/></g><g id="stm" fill="none" stroke="#b58c4c" stroke-width="7" stroke-linecap="round"><path d="M300 210Q296 120 330 40M304 210Q316 140 372 90"/><g fill="#d8b878" stroke="none"><ellipse cx="334" cy="40" rx="13" ry="36" transform="rotate(14 334 40)"/><ellipse cx="378" cy="86" rx="11" ry="30" transform="rotate(42 378 86)"/></g></g><g id="pt"><path id="cl"/><path id="hl" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" opacity=".35"/><g id="gr" fill="none" stroke="#0000001f" stroke-width="5"></g></g><g id="hL"><path d="M-240 60L-90-14Q-40-44-14-26Q8-10-6 18Q-20 44-60 50L-200 128Z" fill="#8d5538"/><path d="M-260 40L-170 6L-140 74L-230 130Z" fill="#c65a34"/></g><g id="hR"><path d="M240 60L90-14Q40-44 14-26Q-8-10 6 18Q20 44 60 50L200 128Z" fill="#8d5538"/><path d="M260 40L170 6L140 74L230 130Z" fill="#c65a34"/></g><g id="dr" fill="#a68a76"><circle cx="120" cy="420" r="9"/><circle cx="88" cy="360" r="6"/><circle cx="486" cy="400" r="10"/><circle cx="520" cy="336" r="6"/><circle cx="462" cy="330" r="5"/></g></svg></div>
+  <div><h2>Sit up straight</h2><ol id="steps">
+    <li><h3>A cold lump</h3><p>Wet your hands. Say hello.</p></li>
+    <li><h3>Up it goes</h3><p>Slowly. Slower. You breathed. Do not breathe.</p></li>
+    <li><h3>Down it goes</h3><p>That is how everybody does it.</p></li>
+    <li><h3>There</h3><p>A bit to the left, but there.</p></li>
+  </ol></div>
+</div></div></section>
 
-        <!--=============== CSS ===============-->
-        <link rel="stylesheet" href="assets/css/styles.css">
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Nobody is perfect</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
-        <title>Gallery image slider - Bedimcode</title>
-    </head>
-    <body>
-        <div class="gallery">
-            <!-- =============== SWIPER GALLERY CARDS =============== -->
-            <div class="swiper gallery-cards">
-                <div class="swiper-wrapper">
-                    <div class="swiper-slide">
-                        <article class="gallery__card">
-                            <img src="assets/img/img1.png" alt="image gallery" class="gallery__img">
-                            <div class="gallery__data">
-                                <h3 class="gallery__title">Ornament Vase</h3>
-                                <span class="gallery__subtitle">Modern</span>
-                            </div>
-                        </article>
-                    </div>
-
-                    <div class="swiper-slide">
-                        <article class="gallery__card">
-                            <img src="assets/img/img2.png" alt="image gallery" class="gallery__img">
-                            <div class="gallery__data">
-                                <h3 class="gallery__title">Ornament Vase</h3>
-                                <span class="gallery__subtitle">Modern</span>
-                            </div>
-                        </article>
-                    </div>
-
-                    <div class="swiper-slide">
-                        <article class="gallery__card">
-                            <img src="assets/img/img3.png" alt="image gallery" class="gallery__img">
-                            <div class="gallery__data">
-                                <h3 class="gallery__title">Ornament Vase</h3>
-                                <span class="gallery__subtitle">Modern</span>
-                            </div>
-                        </article>
-                    </div>
-
-                    <div class="swiper-slide">
-                        <article class="gallery__card">
-                            <img src="assets/img/img4.png" alt="image gallery" class="gallery__img">
-                            <div class="gallery__data">
-                                <h3 class="gallery__title">Ornament Vase</h3>
-                                <span class="gallery__subtitle">Modern</span>
-                            </div>
-                        </article>
-                    </div>
-
-                    <div class="swiper-slide">
-                        <article class="gallery__card">
-                            <img src="assets/img/img5.png" alt="image gallery" class="gallery__img">
-                            <div class="gallery__data">
-                                <h3 class="gallery__title">Ornament Vase</h3>
-                                <span class="gallery__subtitle">Modern</span>
-                            </div>
-                        </article>
-                    </div>
-                </div>
-            </div>
-
-            <!-- =============== SWIPER GALLERY THUMBNAIL =============== -->
-            <div class="gallery__overflow">
-                <div class="swiper gallery-thumbs">
-                    <div class="swiper-wrapper">
-                        <div class="swiper-slide">
-                            <div class="gallery__thumbnail">
-                                <img src="assets/img/img1.png" alt="image thumbnail" class="gallery__thumbnail-img">
-                            </div>
-                        </div>
-    
-                        <div class="swiper-slide">
-                            <div class="gallery__thumbnail">
-                                <img src="assets/img/img2.png" alt="image thumbnail" class="gallery__thumbnail-img">
-                            </div>
-                        </div>
-    
-                        <div class="swiper-slide">
-                            <div class="gallery__thumbnail">
-                                <img src="assets/img/img3.png" alt="image thumbnail" class="gallery__thumbnail-img">
-                            </div>
-                        </div>
-    
-                        <div class="swiper-slide">
-                            <div class="gallery__thumbnail">
-                                <img src="assets/img/img4.png" alt="image thumbnail" class="gallery__thumbnail-img">
-                            </div>
-                        </div>
-                        
-                        <div class="swiper-slide">
-                            <div class="gallery__thumbnail">
-                                <img src="assets/img/img5.png" alt="image thumbnail" class="gallery__thumbnail-img">
-                            </div>
-                        </div>
-                    </div>
-    
-                    <!-- Swiper pagination -->
-                    <div class="swiper-pagination"></div>
-                </div>
-
-                <!-- Swiper arrows -->
-                <div class="swiper-button-next">
-                    <i class="ri-arrow-right-line"></i>
-                </div>
-                <div class="swiper-button-prev">
-                    <i class="ri-arrow-left-line"></i>
-                </div>
-            </div>
-        </div>
-        
-        <!--=============== SWIPER JS ===============-->
-        <script src="assets/js/swiper-bundle.min.js"></script>
-
-        <!--=============== MAIN JS ===============-->
-        <script src="assets/js/main.js"></script>
-    </body>
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Come and get dirty</h2><p class="rise">Thursday evenings, six people, six wheels, one very old radio. Wear a shirt that you do not like.</p><p class="rise">Your first pot will be an ashtray. Everybody’s first pot is an ashtray, even if nobody smokes.</p></div>
+  <div class="pic2 rise"><img src="img/pair.webp" alt="A brown vase and a white vase with lavender on a tray" width="640" height="958" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/stack.webp" alt="A small round table with a sand coloured vase and painted eggs" width="640" height="958" loading="lazy"></div>
+  <div><h2 class="rise">It has a crack</h2><p class="rise">A small one? Put dry flowers in it. A big one? Send us a photo and we will make the same one again. It will not be the same.</p><p class="rise"><a class="btn" href="#menu">Choose a pot</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(34vw,540px)"><span style="--i:0">O</span><span style="--i:1">o</span><span style="--i:2">p</span><span style="--i:3">s</span></p><div class="wrap foot"><p>If you break it, it was already yours.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>
